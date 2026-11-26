@@ -1,0 +1,139 @@
+{
+  "name": "whatsapp-group-ban",
+  "version": "1.0.0",
+  "description": "Ultimate WhatsApp Group Ban System - Real Mass Reporting & Exploitation",
+  "main": "groupban.py",
+  "author": "Faceless Tech",
+  "license": "UNLICENSED",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/faceless-tech/whatsapp-ban-system"
+  },
+  "keywords": [
+    "whatsapp",
+    "ban",
+    "exploit",
+    "report",
+    "cybersecurity",
+    "hacking",
+    "terminal",
+    "dashboard"
+  ],
+  "engines": {
+    "python": ">=3.8"
+  },
+  "scripts": {
+    "start": "python groupban.py",
+    "start-web": "python -m http.server 8080 & python groupban.py",
+    "setup": "pip install -r requirements.txt",
+    "test": "python -m pytest tests/",
+    "build": "pyinstaller --onefile groupban.py",
+    "docker": "docker build -t whatsapp-ban .",
+    "clean": "rm -rf __pycache__ *.pyc *.log",
+    "update": "git pull && pip install -r requirements.txt --upgrade",
+    "backup": "tar -czf backup-$(date +%Y%m%d).tar.gz *",
+    "monitor": "python monitor.py"
+  },
+  "dependencies": {
+    "aiohttp": "^3.9.1",
+    "colorama": "^0.4.6",
+    "fake-useragent": "^1.4.0",
+    "psutil": "^5.9.6",
+    "requests": "^2.31.0",
+    "websockets": "^12.0",
+    "python-dotenv": "^1.0.0",
+    "asyncio": "^3.4.3",
+    "uvloop": "^0.19.0"
+  },
+  "devDependencies": {
+    "pytest": "^7.4.3",
+    "pytest-asyncio": "^0.21.1",
+    "black": "^23.11.0",
+    "flake8": "^6.1.0",
+    "mypy": "^1.7.1"
+  },
+  "files": [
+    "Ban.py",
+    "MassReport.py",
+    "System.py",
+    "Exploits.py",
+    "protocol.py",
+    "groupban.py",
+    "Random.proxy",
+    "Env",
+    "requirements.txt",
+    "README.md",
+    "LICENSE",
+    "config.json"
+  ],
+  "os": [
+    "linux",
+    "windows",
+    "macos"
+  ],
+  "cpu": [
+    "x64",
+    "arm64"
+  ],
+  "contributors": [
+    "Faceless Developer <anonymous@faceless.tech>"
+  ],
+  "bugs": {
+    "url": "https://github.com/faceless-tech/whatsapp-ban-system/issues"
+  },
+  "homepage": "https://github.com/faceless-tech/whatsapp-ban-system#readme",
+  "private": true,
+  "config": {
+    "port": 8080,
+    "host": "0.0.0.0",
+    "log_level": "DEBUG",
+    "max_bans": 5,
+    "stealth_mode": false,
+    "proxy_rotation": true,
+    "encrypt_logs": true,
+    "auto_update": false,
+    "notifications": true,
+    "backup_interval": 3600,
+    "max_history": 1000,
+    "rate_limit": 100,
+    "timeout": 30,
+    "retries": 3,
+    "user_agent_rotation": true,
+    "proxy_test_interval": 300,
+    "cleanup_interval": 86400,
+    "alert_threshold": 90,
+    "performance_monitoring": true,
+    "exploit_enabled": true,
+    "protocol_monitoring": true,
+    "mass_reporting": true,
+    "flood_detection": true,
+    "vulnerability_testing": true,
+    "compliance_mode": false,
+    "debug_mode": false,
+    "simulation_mode": false,
+    "legal_warning": true,
+    "educational_only": true,
+    "responsible_use": true,
+    "terms_accepted": false,
+    "last_modified": "2024-01-15T12:00:00Z",
+    "version_check": true,
+    "security_patch": true,
+    "dependency_check": true,
+    "environment_check": true,
+    "permissions_check": true,
+    "resource_monitoring": true,
+    "network_monitoring": true,
+    "anomaly_detection": true,
+    "auto_recovery": true,
+    "failover_support": true,
+    "load_balancing": true,
+    "scalability": true,
+    "documentation": true,
+    "support_contact": "anonymous@faceless.tech",
+    "donate_url": "https://faceless.tech/donate",
+    "wiki_url": "https://github.com/faceless-tech/whatsapp-ban-system/wiki",
+    "discord_url": "https://discord.gg/faceless",
+    "telegram_url": "https://t.me/faceless_tech",
+    "twitter_url": "https://twitter.com/faceless_dev"
+  }
+      }
